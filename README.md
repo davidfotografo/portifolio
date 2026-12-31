@@ -45,7 +45,7 @@ O card **"Solicitar orçamento"** possui um seletor de canal com duas abas acess
 
 ## 4. Como trocar as fotografias pelas suas
 
-**O portfólio já usa fotos reais de David** (extraídas de 6 posts públicos do Instagram e salvas localmente em `assets/images/portfolio/` em WebP, com `srcset` e `sizes` — 480w, 800w e 1200w na grade, e até 1600w no lightbox, respeitando a proporção original de cada foto). A foto de perfil da seção **Sobre** também já é real, salva localmente em `assets/images/profile/`. As demais seções (Hero e CTA final) ainda usam imagens demonstrativas (Unsplash). Para trocar ou acrescentar fotos:
+**O portfólio já usa fotos reais de David** (salvas localmente em `assets/images/portfolio/` em WebP, com `srcset` e `sizes` — 480w, 800w e 1200w na grade, e versão ampliada no lightbox respeitando a proporção original de cada foto). Além dos registros iniciais, foram adicionadas fotos do ensaio natalino (`Dhl0ePFo_L2` e `Dhl0tgYhLdH`). A foto de perfil da seção **Sobre** também já é real, salva localmente em `assets/images/profile/`. As demais seções (Hero e CTA final) ainda usam imagens demonstrativas (Unsplash). Para trocar ou acrescentar fotos:
 
 1. Converta suas fotos para **WebP** (ex.: Squoosh, Photoshop ou `cwebp`), exportando versões de largura ~480px, ~800px, ~1200px (miniaturas) e ~1600px (lightbox).
 2. Salve em `assets/images/portfolio/` (por exemplo: `assets/images/portfolio/casamento-01-800w.webp`).
@@ -55,7 +55,7 @@ O card **"Solicitar orçamento"** possui um seletor de canal com duas abas acess
    - `alt` (na `<img>`) e `data-alt` (no `<button>`) com uma descrição fiel da foto;
    - `data-caption` (legenda exibida no lightbox) e `data-category` (categoria do filtro);
    - `width` e `height` com as dimensões reais da miniatura (evita salto de layout / CLS).
-4. Categorias de filtro disponíveis (`data-category`): `retratos`, `casamentos`, `eventos`, `ensaios`, `moda`, `paisagens` (o botão `todos` mostra tudo). Atualmente as 12 fotos do portfólio usam `ensaios` (mãe e filha), `casamentos`, `retratos` (estúdio masculino) e `eventos` (ordenação e quadrilha). **A barra de filtros está oculta no momento** (`hidden` na `<div class="portfolio-filters" ... hidden>`, pois será usada no futuro quando houver mais fotos). Para reativá-la, basta remover o atributo `hidden` dessa div — toda a lógica em `js/gallery.js` já está pronta.
+4. Categorias de filtro disponíveis (`data-category`): `retratos`, `casamentos`, `eventos`, `ensaios`, `moda`, `paisagens` (o botão `todos` mostra tudo). Atualmente as 17 fotos do portfólio usam `ensaios` (mãe e filha e ensaios natalinos), `casamentos`, `retratos` (estúdio masculino e retrato natalino) e `eventos` (ordenação e quadrilha). **A barra de filtros está oculta no momento** (`hidden` na `<div class="portfolio-filters" ... hidden>`, pois será usada no futuro quando houver mais fotos). Para reativá-la, basta remover o atributo `hidden` dessa div — toda a lógica em `js/gallery.js` já está pronta.
 5. A foto do fotógrafo na seção **Sobre** está em `.about-portrait img`. O fundo do CTA está em `.cta-media img`. O Hero está em `.hero-media` (lembre também de atualizar o `<link rel="preload">` no `<head>` se trocar a foto do Hero).
 
 ## 5. Conteúdo para revisar antes de publicar
