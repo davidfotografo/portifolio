@@ -15,7 +15,7 @@ window.SITE_CONFIG = {
   brandInitials: 'DF',
 
   tagline: 'Fotografia autoral para histórias reais.',
-  location: 'Ceará • Atendimento na região e viagens',
+  location: 'Nova Russas e região, Ceará',
 
   // Número com DDI + DDD, apenas dígitos (ex.: 55 88 996414677)
   whatsappNumber: '5588996414677',
